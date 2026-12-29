@@ -1,0 +1,16 @@
+{
+  "block-nlm-auth": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/block-nlm-auth.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
